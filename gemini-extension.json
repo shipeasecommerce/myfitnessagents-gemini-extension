@@ -1,0 +1,19 @@
+{
+  "name": "myfitnessagents",
+  "version": "1.0.0",
+  "description": "Read and log your MyFitnessAgents workouts, meals, plan, hydration, sleep and body weight.",
+  "mcpServers": {
+    "myfitnessagents": {
+      "type": "http",
+      "url": "https://mcp.myfitnessagents.app/mcp",
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "fitness:read",
+          "fitness:log"
+        ]
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
